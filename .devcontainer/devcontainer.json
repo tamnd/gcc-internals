@@ -19,7 +19,7 @@
   // digest, and `python -m tools.matrix show chk` prints what each one was configured
   // with.
   "name": "gcc-internals, GCC 16.2 rel",
-  "image": "ghcr.io/tamnd/gcc-internals/rel@sha256:6c8f5c166b00ce955d653b8ffd5d35ba57e0d4c2924647b0747cb0a688ba4df7",
+  "image": "ghcr.io/tamnd/gcc-internals/rel@sha256:2613b43469227015b0583987b1e22c9840028ee0e2c21ab2923c2aa67d818797",
 
   // The image is Ubuntu with a compiler in /opt/gcc and nothing else. Python comes from a
   // feature rather than from the image because adding it to the image would mean

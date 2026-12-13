@@ -1,17 +1,17 @@
 {
   "comment": "Written by the build matrix workflow. Every image the project uses is pulled by the digest in here, so that a job cannot silently be testing a compiler nobody published. Run: python -m tools.matrix digests --check",
   "images": {
-    "ghcr.io/tamnd/gcc-internals/boot:amd64": "sha256:df2286b743497d7142f64843d16d458d252e5c73be245cb41fe7906e8ab3311b",
-    "ghcr.io/tamnd/gcc-internals/boot:arm64": "sha256:213d0ccdf599a9480eaa8d8bb34d454aa8120a18501213ff26035bb982399594",
-    "ghcr.io/tamnd/gcc-internals/chk:amd64": "sha256:1e5b65c08bde1a70617b49d04ce71ff98987270c41fce083532fbd15b182f932",
-    "ghcr.io/tamnd/gcc-internals/chk:arm64": "sha256:b1757678c149f00771b3e42f27656891fb35015411a286201a38eb5fc7c916f6",
-    "ghcr.io/tamnd/gcc-internals/cross:amd64": "sha256:1588c6eaf44594f3162c39462724ccee4f42f10230209cf9a1a2da9e8eb48b66",
-    "ghcr.io/tamnd/gcc-internals/cross:arm64": "sha256:7e79467cbee61141abdcf4a52c8cb9cf0d8784204120d2d4fe588edc1c551d93",
-    "ghcr.io/tamnd/gcc-internals/dbg:amd64": "sha256:8e7c7933e495337fc7f39879da26b837ac6762ed892399621ef6baab3846b054",
-    "ghcr.io/tamnd/gcc-internals/dbg:arm64": "sha256:0f33dbd776076ef469f426512fc9166bd1cbddc7609d42fe777f5baa01ed8230",
-    "ghcr.io/tamnd/gcc-internals/plug:amd64": "sha256:1417de9cad14bfa4a12d1c653ca2b09f1b85705c00d3191db43a19984606b1d3",
-    "ghcr.io/tamnd/gcc-internals/plug:arm64": "sha256:10769488782a8a105f941683962763aeb90641dda9191193173685e203bed296",
-    "ghcr.io/tamnd/gcc-internals/rel:amd64": "sha256:6c8f5c166b00ce955d653b8ffd5d35ba57e0d4c2924647b0747cb0a688ba4df7",
-    "ghcr.io/tamnd/gcc-internals/rel:arm64": "sha256:ee3559bb07ef9472ac940f79cd74e66d806849824cdcb9a0106a2bdd75b18fb2"
+    "ghcr.io/tamnd/gcc-internals/boot:amd64": "sha256:31b3e71ca2071bded3080ed87ae80d91669ea7de600d9d4cef500b1161da5c53",
+    "ghcr.io/tamnd/gcc-internals/boot:arm64": "sha256:9078689b491a5053b532a30e17cb0fdbb3b0f212b33f240cdf36dc77e0226eb4",
+    "ghcr.io/tamnd/gcc-internals/chk:amd64": "sha256:d39bebbd802545d2bee7c02f74806d8cb07e67c1718544effaa5f1899fcfaf15",
+    "ghcr.io/tamnd/gcc-internals/chk:arm64": "sha256:c942871ea20f0fcee340df010a17b30a4e2664a0e40e7c1887f088f932721655",
+    "ghcr.io/tamnd/gcc-internals/cross:amd64": "sha256:53336586f767daf879a32470f03acd01922a93e7143ef665dfe8ba0e2c355947",
+    "ghcr.io/tamnd/gcc-internals/cross:arm64": "sha256:80a3b44ba48deddae472a17a2109ad007fa6ab4fb3428f3a7cfaa43dfa44cac5",
+    "ghcr.io/tamnd/gcc-internals/dbg:amd64": "sha256:6ae1a7da69766f77d374f0198fa3241a32b52ab6f77d64ccaad13416088e256f",
+    "ghcr.io/tamnd/gcc-internals/dbg:arm64": "sha256:0dec0a29f6dd24e821429a373a48cfd771501645346d6615dba66b7cdedbde4f",
+    "ghcr.io/tamnd/gcc-internals/plug:amd64": "sha256:240fef6697b5a0027b48cd5ce26e3dbf054770aa139df9a272556a1e89234ed7",
+    "ghcr.io/tamnd/gcc-internals/plug:arm64": "sha256:7844e13bc42488606d17b0490db26b2d90bc55ce8ff031f804d72f6d1eddbb47",
+    "ghcr.io/tamnd/gcc-internals/rel:amd64": "sha256:2613b43469227015b0583987b1e22c9840028ee0e2c21ab2923c2aa67d818797",
+    "ghcr.io/tamnd/gcc-internals/rel:arm64": "sha256:06767b78baa057f47e47773025bfa498a5bfdce8bc10bf556986d5d9935d90c0"
   }
 }
